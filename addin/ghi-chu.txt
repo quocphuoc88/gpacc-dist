@@ -1,3 +1,6 @@
+[26112406]
+- Sửa: kết chuyển không còn chặn hoá đơn bán ra khi tài khoản Nợ của tiền hàng và tiền thuế khác nhau (hoá đơn điều chỉnh giảm, hàng bán bị trả lại).
+
 [26112405]
 - Sửa: «Hạch toán thanh lý TSCĐ» báo lỗi 457 khi thanh lý từ 2 tài sản trở lên mua cùng một hoá đơn.
 

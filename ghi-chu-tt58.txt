@@ -8,6 +8,10 @@
 #  dong, dong # la chu thich. Khong de nguyen am / chu d DINH LIEN chu so.
 # =============================================================================
 
+[26112702] 01/12/2026
+
+- Sửa: kết chuyển không còn chặn hoá đơn bán ra khi tài khoản Nợ của tiền hàng và tiền thuế khác nhau (hoá đơn điều chỉnh giảm, hàng bán bị trả lại).
+
 [26112701] 27/11/2026
 
 - Cải tiến: các hộp chọn tệp để lấy dữ liệu vào (XML/Excel hóa đơn, BCTC XML năm trước, dữ liệu năm trước, sao kê ngân hàng, sổ năm khác, logo…) nay luôn mở ở thư mục chứa sổ đang làm, không còn mở thư mục của khách làm trước đó.
