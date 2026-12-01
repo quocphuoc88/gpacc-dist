@@ -16,6 +16,13 @@
 #  Cu de mot dau cach truoc chu so la an toan. giao_khach.py tu kiem dieu nay.
 # =============================================================================
 
+[26112703] 01/12/2026
+
+- Sửa (Giá thành): nạp file Giá thành vào sổ không còn xoá số bạn tự gõ ở khối giá vốn khác — chỉ thay các dòng bút toán giá thành.
+- Sửa (Giá thành): đang mở một file khác trùng tên với file Giá thành thì sổ báo rõ, không đọc nhầm.
+- Mới: «Kéo DL» có ô «Giá thành (file GT)» (sổ có nối file Giá thành) — nạp file Giá thành cùng lúc kéo, tự lấy đúng các tháng file Giá thành đã tính.
+- Cập nhật: từ lần cập nhật sau bản này, mỗi lần chỉ tải khoảng 1 MB thay vì 5–7 MB.
+
 [26112702] 01/12/2026
 
 - Sửa: kết chuyển không còn chặn hoá đơn bán ra khi tài khoản Nợ của tiền hàng và tiền thuế khác nhau (hoá đơn điều chỉnh giảm, hàng bán bị trả lại).

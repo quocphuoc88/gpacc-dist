@@ -1,3 +1,8 @@
+[26112407]
+- Sửa (Giá thành): nạp file Giá thành vào sổ không còn xoá số bạn tự gõ ở khối giá vốn khác — chỉ thay các dòng bút toán giá thành.
+- Sửa (Giá thành): đang mở một file khác trùng tên với file Giá thành thì sổ báo rõ, không đọc nhầm.
+- Mới: «Kéo DL» có ô «Giá thành (file GT)» (sổ có nối file Giá thành) — nạp file Giá thành cùng lúc kéo, tự lấy đúng các tháng file Giá thành đã tính.
+
 [26112406]
 - Sửa: kết chuyển không còn chặn hoá đơn bán ra khi tài khoản Nợ của tiền hàng và tiền thuế khác nhau (hoá đơn điều chỉnh giảm, hàng bán bị trả lại).
 
