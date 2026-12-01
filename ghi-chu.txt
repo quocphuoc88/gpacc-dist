@@ -16,6 +16,10 @@
 #  Cu de mot dau cach truoc chu so la an toan. giao_khach.py tu kiem dieu nay.
 # =============================================================================
 
+[26112704] 02/12/2026
+
+- Sửa: «Kéo DL» có chọn Giá thành mà phần mềm báo lỗi hoặc không có chứng từ thì vẫn nạp file Giá thành (trước đây bỏ qua).
+
 [26112703] 01/12/2026
 
 - Sửa (Giá thành): nạp file Giá thành vào sổ không còn xoá số bạn tự gõ ở khối giá vốn khác — chỉ thay các dòng bút toán giá thành.

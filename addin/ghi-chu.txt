@@ -1,3 +1,6 @@
+[26112408]
+- Sửa: «Kéo DL» có chọn Giá thành mà phần mềm báo lỗi hoặc không có chứng từ thì vẫn nạp file Giá thành (trước đây bỏ qua).
+
 [26112407]
 - Sửa (Giá thành): nạp file Giá thành vào sổ không còn xoá số bạn tự gõ ở khối giá vốn khác — chỉ thay các dòng bút toán giá thành.
 - Sửa (Giá thành): đang mở một file khác trùng tên với file Giá thành thì sổ báo rõ, không đọc nhầm.
