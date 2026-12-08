@@ -1,3 +1,9 @@
+[26112409]
+- Sửa (Lưu chuyển tiền tệ): chỉ tiêu 27 «Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia» nay lấy mọi tài khoản 515 (trước chỉ 5151) — lãi tiền gửi ngân hàng lên đúng báo cáo và XML. Sổ đang dùng: bấm «Nâng Cấp Bố Cục».
+- Sửa: «Lấy DL File Cũ» và lấy số dư năm trước nay mở file cũ chỉ để đọc số liệu, không chạy macro của file cũ — tránh phần mềm diệt virus (Kaspersky) báo nhầm và xoá file.
+- Sửa (Giá thành XD): bút toán Nợ 622 có ghi mã công trình nay tính thẳng vào nhân công của công trình đó (trước bị chia cho mọi công trình theo tiêu thức).
+- Giá thành XD: khi tính giá thành, báo các mã vật tư xuất vượt tồn (bán/xuất trước khi có chứng từ nhập); cột chi phí 627 ở chi tiết công trình đổi tên «Chi phí chung».
+
 [26112408]
 - Sửa: «Kéo DL» có chọn Giá thành mà phần mềm báo lỗi hoặc không có chứng từ thì vẫn nạp file Giá thành (trước đây bỏ qua).
 

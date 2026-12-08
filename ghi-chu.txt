@@ -16,6 +16,12 @@
 #  Cu de mot dau cach truoc chu so la an toan. giao_khach.py tu kiem dieu nay.
 # =============================================================================
 
+[26112705] 08/12/2026
+
+- Sửa (Lưu chuyển tiền tệ): chỉ tiêu 27 «Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia» nay lấy mọi tài khoản 515 (trước chỉ 5151) — lãi tiền gửi ngân hàng lên đúng báo cáo và XML.
+- Sửa: «Lấy DL File Cũ» và lấy số dư năm trước nay mở file cũ chỉ để đọc số liệu, không chạy macro của file cũ — tránh phần mềm diệt virus (Kaspersky) báo nhầm và xoá file.
+- Sửa (Cập nhật): khi tải bản cập nhật về không đúng (thường do phần mềm diệt virus hoặc tường lửa chặn), sổ cho chọn file GPAcc gửi để cập nhật Offline thay vì chỉ báo «máy chủ đang đồng bộ».
+
 [26112704] 02/12/2026
 
 - Sửa: «Kéo DL» có chọn Giá thành mà phần mềm báo lỗi hoặc không có chứng từ thì vẫn nạp file Giá thành (trước đây bỏ qua).
