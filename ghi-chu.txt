@@ -16,6 +16,11 @@
 #  Cu de mot dau cach truoc chu so la an toan. giao_khach.py tu kiem dieu nay.
 # =============================================================================
 
+[26112706] 08/12/2026
+
+- Sửa: phân bổ chi phí / khấu hao theo ngày — tài sản bắt đầu giữa tháng bị trích dư ở tháng áp cuối và tháng cuối (cộng lại vượt nguyên giá) khi số phân bổ 1 tháng được làm tròn. Sổ đang dùng: bấm lại Cập nhật / Kết chuyển phân bổ các tháng còn lại.
+- Sửa: «Lấy Số Dư Đầu Bảng CDSPS» năm trước bấm nhiều lần thì số dư tiền mặt (TK 111) bị cộng dồn gấp đôi, gấp ba — nay bấm bao nhiêu lần cũng ra đúng một lần số.
+
 [26112705] 08/12/2026
 
 - Sửa (Lưu chuyển tiền tệ): chỉ tiêu 27 «Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia» nay lấy mọi tài khoản 515 (trước chỉ 5151) — lãi tiền gửi ngân hàng lên đúng báo cáo và XML.

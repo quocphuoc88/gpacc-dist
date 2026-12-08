@@ -8,6 +8,11 @@
 #  dong, dong # la chu thich. Khong de nguyen am / chu d DINH LIEN chu so.
 # =============================================================================
 
+[26112706] 08/12/2026
+
+- Sửa: phân bổ chi phí / khấu hao theo ngày — tài sản bắt đầu giữa tháng bị trích dư ở tháng áp cuối và tháng cuối (cộng lại vượt nguyên giá) khi số phân bổ 1 tháng được làm tròn. Sổ đang dùng: bấm lại Cập nhật / Kết chuyển phân bổ các tháng còn lại.
+- Sửa: «Lấy Số Dư Đầu Bảng CDSPS» năm trước bấm nhiều lần thì số dư tiền mặt (TK 111) bị cộng dồn gấp đôi, gấp ba — nay bấm bao nhiêu lần cũng ra đúng một lần số.
+
 [26112705] 08/12/2026
 
 - Sửa: «Lấy DL File Cũ» và lấy số dư năm trước nay mở file cũ chỉ để đọc số liệu, không chạy macro của file cũ — tránh phần mềm diệt virus (Kaspersky) báo nhầm và xoá file.
