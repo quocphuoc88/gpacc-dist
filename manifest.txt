@@ -9,11 +9,11 @@
 # =============================================================================
 
 # VER | <yymmdd> | U neu co doi customUI (bo trong neu khong doi)
-VER|26112706|
+VER|26112707|
 
 # BIN | <url vbaProject.bin> | <sha256>
-BIN|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin/26112706/vbaProject.bin|4574560878347de3941e83b60b73224efc0c36b56159b9c86d0b5f44f81509e0|6756352
-BINNHE|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin/26112706/nhe/vbaProject.bin|03c1c3410239f54a237f214eeb865b2cb16f00e365a836abf96950b27ff1b9a4|1034752
+BIN|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin/26112707/vbaProject.bin|54f4bb419a34af4f9dc313f39a5c263eb443d84ecf0d11f3cbe760b8c922a34a|6818816
+BINNHE|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin/26112707/nhe/vbaProject.bin|c9876ad1a99c7c6c34972cf99ea7b746febafef79d6a70101a5da3a24257bf03|1035776
 
 # UI | <url customUI.xml> | <sha256>
 UI|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin/26100601/customUI.xml|be46f507161cfddf7d74e8c9e8c7da8b5c3b71936436301090b322531dee8fc7|21788
@@ -102,13 +102,13 @@ MAU|BCTC-LCTTGT|TT99|2026-01-01||CuoiKy|LCGT|https://raw.githubusercontent.com/q
 #   «Diem moi» hien cho nguoi dung: luc bam Check Update (vai dong dau, Cancel de xem
 #   day du), ngay sau khi cap nhat xong, va bat cu luc nao qua «Thong Tin Phien Ban».
 #   Moi ban la mot muc bat dau bang [yymmdd] o dau dong. Doc boi ModDist.DistGhiChu.
-GHICHU|1|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/ghi-chu.txt|d1ec4d01ccbe0269e4254a831df011a22490d0c7fe6d7aeee72e2ead96b7a446|46379
+GHICHU|1|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/ghi-chu.txt|c80e4209b7c3c7b6b2491009f77e875b36dd9845090a37adf761fc979bf57273|46598
 
 # KHOSHEET | <so schema> | <url KhoSheet.xlsx> | <sha256> | <kich thuoc>
 #   Goi chua BAN TRONG cua MOI sheet trong ban goc. Chi tai ve khi file khach THIEU HAN
 #   mot sheet goc - thay cho duong nang "tao file moi roi Lay DL file cu".
 #   Doc boi ModKhoSheet.LaySheetThieu (Code new 2026-09-21).
-KHOSHEET|1|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/KhoSheet.xlsx|bee564f5161c61c56bfa2af783a9f49b836f6fabbdf38a5796f17e0efd81ae7d|1719854
+KHOSHEET|1|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/KhoSheet.xlsx|854d69000e09478ff2c64f237a2a06f7bc789f3d248f75a62e32d95550458af2|1720263
 
 
 
@@ -196,13 +196,17 @@ UI_HKD|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_hkd/261
 
 
 
-BINNHE_DNL|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_dnl/26112706/nhe/vbaProject.bin|4ceffbb2e253db2618d1cd2b569bee9a92055888e4b1b9dc87b106e0d1fe6b97|1034752
+BINNHE_DNL|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_dnl/26112707/nhe/vbaProject.bin|e15d9d6000ccf77f3e8b2913391e4326b175305287acf45ab55b10bdf3ac6393|1035776
 
-BINNHE_CN|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_cn/26112706/nhe/vbaProject.bin|1d1510c5bfab973ed88d2dd33140c07eebb476adbefc1073b343cbcb703e9900|1036288
+BINNHE_CN|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_cn/26112707/nhe/vbaProject.bin|66609a6a36768c1e221b780fcdfa44584fb34cfd100652f23d3b4edce008d42a|1037312
 
-BINNHE_LND|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_lnd/26112706/nhe/vbaProject.bin|5e2e63f063f7d9066cc96249490a6f329ef767302cbc40d1daaa1da7387e1c36|1034240
+BINNHE_LND|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_lnd/26112707/nhe/vbaProject.bin|1501af6c03d32f126ef02329d66e1c2c96ca6f9a4cd9c3cbd337ad7265d33b2c|1035264
 
-BINNHE_TT58|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_tt58/26112706/nhe/vbaProject.bin|c1d37db6035b134787ccad12f521fd4cb445a4aad7d959a7490339e83e478f35|1037312
+BINNHE_TT58|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_tt58/26112707/nhe/vbaProject.bin|067db413115a2887da8d7c06689d2ac28e2e1d9c5cdcb3e177c0456d12d77a3f|1038336
+
+
+
+
 
 
 
@@ -215,27 +219,27 @@ BINNHE_TT58|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_tt
 # --- KENH RIENG CUA BAN DOANH NGHIEP LON (TT99 + gop ban le) ----------
 #  Ban DNL KHONG dung chung dong VER/BIN/UI voi ban goc (doc *_DNL, ghi chu dung chung ghi-chu.txt).
 #  VER_DNL / BIN_DNL / UI_DNL - tao boi PhatHanhTT.ps1 -Channel dnl (giao_khach_dnl.py).
-VER_DNL|26112706|
-BIN_DNL|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_dnl/26112706/vbaProject.bin|33386c7840fb9b09e1c113fbd198ba1bb098084eb3b964eb9a712a52b3bf4578|6756352
-UI_DNL|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_dnl/26112706/customUI.xml|be46f507161cfddf7d74e8c9e8c7da8b5c3b71936436301090b322531dee8fc7|21788
+VER_DNL|26112707|
+BIN_DNL|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_dnl/26112707/vbaProject.bin|800e659cded38bac99ba28f0649f6d6b1374203d07bae583d875a6879cd3d297|6818816
+UI_DNL|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_dnl/26112707/customUI.xml|be46f507161cfddf7d74e8c9e8c7da8b5c3b71936436301090b322531dee8fc7|21788
 
 # --- KENH RIENG CUA BAN NHIEU CHI NHANH (TT99 + BCTC theo chi nhanh) ----------
 #  Ban CN KHONG dung chung dong VER/BIN/UI voi ban goc (doc *_CN, ghi chu ghi-chu-cn.txt).
 #  VER_CN / BIN_CN / UI_CN - tao boi PhatHanhTT.ps1 -Channel cn (giao_khach_cn.py).
-VER_CN|26112706|
-BIN_CN|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_cn/26112706/vbaProject.bin|b289178eb7f4dda1e590bb22a55f1b8abff7c4703fe84063df21b9272a93652b|6763520
-UI_CN|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_cn/26112706/customUI.xml|7fb24b93e27ce48cee4756aa40259d371d26941aa25e8841ba463378b137ad8e|23197
+VER_CN|26112707|
+BIN_CN|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_cn/26112707/vbaProject.bin|0a8bfd1f00ccedbb46728d59b13a9651b60edc6202c6e99293d43dbe0be6340b|6825984
+UI_CN|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_cn/26112707/customUI.xml|7fb24b93e27ce48cee4756aa40259d371d26941aa25e8841ba463378b137ad8e|23197
 
 # --- KENH RIENG CUA BAN LECH NIEN DO (nien do ke toan khac 01/01-31/12) ----------
 #  Ban lech nien do KHONG dung chung dong VER/BIN/UI voi ban goc (doc *_LND, ghi chu ghi-chu-lnd.txt).
 #  VER_LND / BIN_LND / UI_LND - tao boi PhatHanhTT.ps1 -Channel lnd (giao_khach_lnd.py).
-VER_LND|26112706|
-BIN_LND|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_lnd/26112706/vbaProject.bin|4563da6cd91bc066f46f404c94d5fdcec3ae81902b9d0ff46dcebe5cbc63f2ad|6857728
-UI_LND|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_lnd/26112706/customUI.xml|be46f507161cfddf7d74e8c9e8c7da8b5c3b71936436301090b322531dee8fc7|21788
+VER_LND|26112707|
+BIN_LND|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_lnd/26112707/vbaProject.bin|977887f494147b45959dfec71783a2a5b7874a1db9f7d2464c967c2a107c9e16|6920192
+UI_LND|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_lnd/26112707/customUI.xml|be46f507161cfddf7d74e8c9e8c7da8b5c3b71936436301090b322531dee8fc7|21788
 
 # --- KENH RIENG CUA BAN TT58 (che do ke toan doanh nghiep sieu nho - TT58/2026/TT-BTC) ----------
 #  Ban TT58 KHONG dung chung dong VER/BIN/UI voi ban goc (doc *_TT58, ghi chu ghi-chu-tt58.txt).
 #  VER_TT58 / BIN_TT58 / UI_TT58 - tao boi PhatHanhTT.ps1 -Channel tt58 (giao_khach_tt58.py).
-VER_TT58|26112706|
-BIN_TT58|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_tt58/26112706/vbaProject.bin|35513a261592030ea52016ce5c1a492cfb03c0303de1bf8c0e4cfb3ed2dc58ca|6807040
-UI_TT58|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_tt58/26112706/customUI.xml|70f50aaf4a2fdf6691aee6f5d05acd0769d08d5cade1b0f58511769b60e03ef4|19753
+VER_TT58|26112707|
+BIN_TT58|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_tt58/26112707/vbaProject.bin|64260bad549b32bac75024b8aee6285c1a1ba2f95f73d92d6791d58b316b3ef4|6868480
+UI_TT58|https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/bin_tt58/26112707/customUI.xml|70f50aaf4a2fdf6691aee6f5d05acd0769d08d5cade1b0f58511769b60e03ef4|19753

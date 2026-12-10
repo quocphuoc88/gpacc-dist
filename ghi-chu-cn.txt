@@ -7,6 +7,10 @@
 #  dong, dong # la chu thich. Khong de nguyen am / chu d DINH LIEN chu so.
 # =============================================================================
 
+[26112707] 10/12/2026
+
+- Cập nhật: thêm máy chủ tải Dropbox (thử trước GitHub) — máy có phần mềm diệt virus hoặc tường lửa chặn GitHub vẫn cập nhật được từ các lần sau.
+
 [26112706] 08/12/2026
 
 - Sửa: phân bổ chi phí / khấu hao theo ngày — tài sản bắt đầu giữa tháng bị trích dư ở tháng áp cuối và tháng cuối (cộng lại vượt nguyên giá) khi số phân bổ 1 tháng được làm tròn. Sổ đang dùng: bấm lại Cập nhật / Kết chuyển phân bổ các tháng còn lại.
