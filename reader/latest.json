@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.2.1",
-  "size": 10409145,
-  "sha256": "31da838a361b2e56e6169d6c4ccd5cf585e3bad3a500709268886b5f365fa13b",
+  "version": "0.2.2",
+  "size": 10434136,
+  "sha256": "825a36a32fd588a15f10d41e5f68a960c1e32c9b15ad611a3ca49ff2677014a8",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.2.1.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.2.1.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.2.2.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.2.2.zip"
   ],
-  "notes": "0.2.1: có biểu tượng riêng; màn hình chào với nút mở nhanh, lập bảng kê hóa đơn từ file hoặc cả thư mục, danh sách file mở gần đây.",
+  "notes": "0.2.2: mở nhiều file trong một cửa sổ, mỗi file một tab như trình duyệt (Ctrl+W đóng tab, Ctrl+Tab chuyển tab); nút «Vừa trang» xem trọn cả trang trong khung (Ctrl+0); tờ khai/thông báo thuế có chữ ký số hiện khung «Chữ ký hợp lệ — Ký bởi — Ký ngày» ngay trên tờ khai; không còn báo kiểm tra cập nhật mỗi lần mở file.",
   "date": "11/12/2026",
-  "sig": "/1biQ1ZKCjMIuzwjYRL2W4Ds59Ubm1mdzF2lFbzffJ1XUzSrzOCYj1rtYClLev2jFCxVRSuFQ+rqIwmu5Q29AQ=="
+  "sig": "p0yIYoP1E3wLwp3twHrLo+U7CAOoaXW5o0imAW7cPLEpkvTi3od9azoHttUdQh8oqbkastHwt/BZ8ZY59iw9CA=="
 }
