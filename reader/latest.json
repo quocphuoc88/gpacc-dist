@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.2.3",
-  "size": 10565588,
-  "sha256": "63c9ec3acccb63a3c08c8afc9a338bdd9eb2ee2cba29a1532cf6d3d2817f011c",
+  "version": "0.2.4",
+  "size": 10606707,
+  "sha256": "9fae4f627f3ec5f6296a5b3b6f2433008a66fad4f61377db9bcac8b417326f41",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.2.3.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.2.3.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.2.4.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.2.4.zip"
   ],
-  "notes": "0.2.3: thanh công cụ gọn (nút biểu tượng, rê chuột xem tên); nhớ vị trí, kích thước cửa sổ (cả phóng to) cho lần mở sau; file PDF / XML / TXT có biểu tượng và tên loại riêng trong Explorer (ẩn đuôi file vẫn phân biệt được); nút Cập nhật luôn hiện đầu dòng báo.",
-  "date": "11/12/2026",
-  "sig": "ZNopsU792BK5CCZ6gxxyOBYt6jwSXZlb0yTtRFSUr9bkdTG2XDJCMfzaMvpNajkXNi7JsUA16gbGoJ/8tnwpCA=="
+  "notes": "0.2.4: chuột phải trên trang có menu (vừa trang, phóng to/thu nhỏ, chuyển trang, chép chữ trang, chép đường dẫn, in, chuyển đổi, mở thư mục chứa file, cửa sổ riêng, đóng tab); kéo tab ra ngoài thanh tab để mở file ở cửa sổ riêng, chuột phải tab có thêm lệnh; «Vừa trang» luôn canh giữa trang (trước đây lệch phải sau khi phóng to).",
+  "date": "12/12/2026",
+  "sig": "kenWE8tDkx/lLU6IxGZxUp2T3i+LA3NewjfH68p59mAzBrKcMdcL/OTJ8Zn9Ng+3PtfQ3W2AQHM4OJaM1Lu8Ag=="
 }
