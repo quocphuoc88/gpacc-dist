@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.2.0",
-  "size": 10311997,
-  "sha256": "ad5dee9039a552061d178c290179d5d668581967fc848769093460ea016df632",
+  "version": "0.2.1",
+  "size": 10409145,
+  "sha256": "31da838a361b2e56e6169d6c4ccd5cf585e3bad3a500709268886b5f365fa13b",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.2.0.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.2.0.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.2.1.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.2.1.zip"
   ],
-  "notes": "Bản đầu tiên GPAcc Reader 0.2.0: đọc PDF (OCR bản scan), tờ khai/thông báo thuế XML theo mẫu Tổng cục Thuế, hóa đơn điện tử XML (kiểm chữ ký số, xuất Excel/bảng kê), in, ký số PDF.",
+  "notes": "0.2.1: có biểu tượng riêng; màn hình chào với nút mở nhanh, lập bảng kê hóa đơn từ file hoặc cả thư mục, danh sách file mở gần đây.",
   "date": "11/12/2026",
-  "sig": "2SiyxtqXl7CgUGvc7sx7L3IPUbIKP0czsn5BzCvCcSZxRIZWdIWBUyei4R7TeY/Fi1vPEKlephbtLGYExicICg=="
+  "sig": "/1biQ1ZKCjMIuzwjYRL2W4Ds59Ubm1mdzF2lFbzffJ1XUzSrzOCYj1rtYClLev2jFCxVRSuFQ+rqIwmu5Q29AQ=="
 }
