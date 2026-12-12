@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.3.3",
-  "size": 10885578,
-  "sha256": "fa5ddf0048cd638e42eee7c0fe7d138b7868cb3906f96267b906966f3d34e3c5",
+  "version": "0.4.0",
+  "size": 11074361,
+  "sha256": "413b7ac82d912d13403c6380e11a27584bf1651376141452fadef0f478a6c480",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.3.3.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.3.3.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.4.0.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.4.0.zip"
   ],
-  "notes": "Sao kê ngân hàng → sổ: chọn nhiều file sao kê (Excel, CSV, PDF — ACB, Vietcombank, Techcombank, MB, Eximbank, HDBank, VietinBank, Agribank, BIDV…) → file Excel đúng cột sheet NH của sổ GPAcc để dán; kèm kiểm chuỗi số dư từng dòng và đối chiếu số dư đầu/cuối in trên sao kê. PDF trang in xoay ngang (Eximbank, Techcombank) nay đọc và chọn chữ đúng.",
+  "notes": "Ghép / tách / nén PDF: ghép nhiều PDF và ảnh chụp chứng từ (jpg, png, tiff, heic) thành một file; trích, tách từng trang, xoay, xóa, đổi thứ tự trang trên lưới ảnh thu nhỏ; nén ảnh scan cho nhẹ khi nộp cổng thuế, BHXH, ngân hàng — làm trên máy, không đưa file lên mạng. In hóa đơn XML hàng loạt: chọn cả thư mục, file nén hoặc email → một PDF gộp để in (mỗi hóa đơn một trang mới, xếp theo ngày), mỗi hóa đơn một PDF, hoặc chép XML ra thư mục mới với tên chuẩn «ngày_ký hiệu_số_tên»; không sửa file gốc. Ảnh điện thoại xoay dọc mở nhanh hơn nhiều.",
   "date": "12/12/2026",
-  "sig": "hi6loX+HOVaSsgw8rTrrbp5fVquurR+ai8hzznVjgShmul3gK1C9k0xpne3flRRFVgbyAw4BQWO862lgaOKiBw=="
+  "sig": "AEAcE2AbCSjd6om/z6Ls8FXwwNUst39HwlPUID0j/p4qH3AxSdxNFNGavd2KI0dOMPQkz7UUnKNUGqLqHl77Cw=="
 }
