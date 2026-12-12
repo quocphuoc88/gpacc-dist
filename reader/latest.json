@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.5.1",
-  "size": 11279635,
-  "sha256": "1e31e7772f459c48454bf72e04b6044217974c8649ebeecbb426eaae41ce9049",
+  "version": "0.5.3",
+  "size": 11362995,
+  "sha256": "f36996e11f076088f79434262da6df93f4b5e58529b59cd03a7513914fe94727",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.5.1.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.5.1.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.5.3.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.5.3.zip"
   ],
-  "notes": "0.5.1: Xem nhanh file Word .doc đời cũ và mọi sheet của file Excel .xls cũ. Tự đổi chữ gõ font VNI (VNI-Times…) và TCVN3 (.VnTime…) sang Unicode khi xem — không còn chữ lỗi kiểu «DANH SAÙCH». Ô đánh dấu ☐/☑ hiện đúng.",
+  "notes": "Chuyển PDF sang Excel/Word giữ đúng bảng gốc: ô gộp, viền, độ rộng cột, chữ đậm/nghiêng, số/ngày/phần trăm đúng kiểu; Word ra đoạn văn liền mạch và bảng thật. Hộp chọn tệp nhớ thư mục vừa dùng; mở lại tệp Excel/Word/XML đã xem thì hiện ngay.",
   "date": "12/12/2026",
-  "sig": "Rg7I5FW87k5laKmnkRTb7/IbIhUxR1BC8LpXw/PAka07cZNp3q7qNpZcivpFhQIs3BEya9BtGlOkG1azvnUWBA=="
+  "sig": "RS8oeuExgtWwb7RvEfzUkMUFEBR65dlsgmQFRqarSko5jbMgZnBzfGA+XnudnAmvlD4J6vZnK7rv3tJ0GhRkAw=="
 }
