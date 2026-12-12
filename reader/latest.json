@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.4.0",
-  "size": 11074361,
-  "sha256": "413b7ac82d912d13403c6380e11a27584bf1651376141452fadef0f478a6c480",
+  "version": "0.5.0",
+  "size": 11259480,
+  "sha256": "c96aab8e6cdb9aa3bd06e86c61c25bb15a512ee0d710bd21f8be03b29821f7ff",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.4.0.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.4.0.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.5.0.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.5.0.zip"
   ],
-  "notes": "Ghép / tách / nén PDF: ghép nhiều PDF và ảnh chụp chứng từ (jpg, png, tiff, heic) thành một file; trích, tách từng trang, xoay, xóa, đổi thứ tự trang trên lưới ảnh thu nhỏ; nén ảnh scan cho nhẹ khi nộp cổng thuế, BHXH, ngân hàng — làm trên máy, không đưa file lên mạng. In hóa đơn XML hàng loạt: chọn cả thư mục, file nén hoặc email → một PDF gộp để in (mỗi hóa đơn một trang mới, xếp theo ngày), mỗi hóa đơn một PDF, hoặc chép XML ra thư mục mới với tên chuẩn «ngày_ký hiệu_số_tên»; không sửa file gốc. Ảnh điện thoại xoay dọc mở nhanh hơn nhiều.",
+  "notes": "0.5.0: Làm sạch ảnh chụp chứng từ (cắt nền, kéo thẳng, trắng nền, giữ dấu đỏ); PDF có lớp chữ OCR (tìm Ctrl+F, chép chữ được); đóng dấu «ĐÃ HẠCH TOÁN»/«BẢN SAO», dòng đầu trang, đánh số «Trang i/n» — đều trong màn hình Ghép / tách / nén PDF. Xem nhanh file Excel (.xlsx, .xls) và Word (.docx) ngay trong app.",
   "date": "12/12/2026",
-  "sig": "AEAcE2AbCSjd6om/z6Ls8FXwwNUst39HwlPUID0j/p4qH3AxSdxNFNGavd2KI0dOMPQkz7UUnKNUGqLqHl77Cw=="
+  "sig": "K4muHE9pY03qlXH509thn5PwZNLiuSJ4p74/DpauSBPCs1uutgDKv7lR860i5wcOYdAtf1nd//vB75fTf0bUAQ=="
 }
