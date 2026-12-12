@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.3.0",
-  "size": 10708436,
-  "sha256": "c176556d5bb0ee3d48943729773fb5795879d5446ca886b62eb62ed3e842fc57",
+  "version": "0.3.1",
+  "size": 10718076,
+  "sha256": "f6382d82c1d476050931fb5ac6e627b9897061bab79f69cd619f7bd1232ed759",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.3.0.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.3.0.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.3.1.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.3.1.zip"
   ],
-  "notes": "0.3.0: Kiểm hóa đơn hàng loạt — chọn file hoặc cả thư mục hóa đơn (đọc thẳng file .zip tải từ cổng thuế, không cần giải nén). App kiểm từng hóa đơn: chữ ký số, số tiền bằng chữ so với bằng số, tiền thuế theo từng thuế suất, cộng tiền hàng + thuế + phí, MST người mua, hóa đơn có mã thiếu mã CQT, ký sau ngày lập; tự gộp file trùng (bản gốc NCC + bản tải cổng) và phân Mua vào / Bán ra. Đối chiếu với các file danh sách tải từ hoadondientu.gdt.gov.vn (chọn nhiều file, mẫu cũ hay mới đều đọc được): hóa đơn trên cổng thiếu file XML, file không có trên cổng, lệch tiền, đã bị thay thế / điều chỉnh / hủy.",
+  "notes": "Mở ảnh chụp (JPG, PNG, HEIC iPhone…) và file scan TIFF nhiều trang, tự đọc chữ (OCR); mở file nén ZIP/RAR/7Z; kiểm hóa đơn đọc thẳng file nén",
   "date": "12/12/2026",
-  "sig": "ol4acfpZIjHsaiDJTim2gVEg2qtt1g4P7mBHZFh9FSuEMLiyFP1PuKs6ZOqIERCv31BvIdfdFPq/+43W7yrDBw=="
+  "sig": "FHWqRTVuHyew9Nc4TVFDCxfWE7q9l1Nk7MdOlqRcCGhF4gfrqs0ZSvFfQ0u+PMzqHN3hDwKU0Qo56AAV89cUAw=="
 }
