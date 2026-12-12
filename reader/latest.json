@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.5.0",
-  "size": 11259480,
-  "sha256": "c96aab8e6cdb9aa3bd06e86c61c25bb15a512ee0d710bd21f8be03b29821f7ff",
+  "version": "0.5.1",
+  "size": 11279635,
+  "sha256": "1e31e7772f459c48454bf72e04b6044217974c8649ebeecbb426eaae41ce9049",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.5.0.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.5.0.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.5.1.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.5.1.zip"
   ],
-  "notes": "0.5.0: Làm sạch ảnh chụp chứng từ (cắt nền, kéo thẳng, trắng nền, giữ dấu đỏ); PDF có lớp chữ OCR (tìm Ctrl+F, chép chữ được); đóng dấu «ĐÃ HẠCH TOÁN»/«BẢN SAO», dòng đầu trang, đánh số «Trang i/n» — đều trong màn hình Ghép / tách / nén PDF. Xem nhanh file Excel (.xlsx, .xls) và Word (.docx) ngay trong app.",
+  "notes": "0.5.1: Xem nhanh file Word .doc đời cũ và mọi sheet của file Excel .xls cũ. Tự đổi chữ gõ font VNI (VNI-Times…) và TCVN3 (.VnTime…) sang Unicode khi xem — không còn chữ lỗi kiểu «DANH SAÙCH». Ô đánh dấu ☐/☑ hiện đúng.",
   "date": "12/12/2026",
-  "sig": "K4muHE9pY03qlXH509thn5PwZNLiuSJ4p74/DpauSBPCs1uutgDKv7lR860i5wcOYdAtf1nd//vB75fTf0bUAQ=="
+  "sig": "Rg7I5FW87k5laKmnkRTb7/IbIhUxR1BC8LpXw/PAka07cZNp3q7qNpZcivpFhQIs3BEya9BtGlOkG1azvnUWBA=="
 }
