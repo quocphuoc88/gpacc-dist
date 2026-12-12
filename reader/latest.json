@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.2.4",
-  "size": 10606707,
-  "sha256": "9fae4f627f3ec5f6296a5b3b6f2433008a66fad4f61377db9bcac8b417326f41",
+  "version": "0.3.0",
+  "size": 10708436,
+  "sha256": "c176556d5bb0ee3d48943729773fb5795879d5446ca886b62eb62ed3e842fc57",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.2.4.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.2.4.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.3.0.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.3.0.zip"
   ],
-  "notes": "0.2.4: chuột phải trên trang có menu (vừa trang, phóng to/thu nhỏ, chuyển trang, chép chữ trang, chép đường dẫn, in, chuyển đổi, mở thư mục chứa file, cửa sổ riêng, đóng tab); kéo tab ra ngoài thanh tab để mở file ở cửa sổ riêng, chuột phải tab có thêm lệnh; «Vừa trang» luôn canh giữa trang (trước đây lệch phải sau khi phóng to).",
+  "notes": "0.3.0: Kiểm hóa đơn hàng loạt — chọn file hoặc cả thư mục hóa đơn (đọc thẳng file .zip tải từ cổng thuế, không cần giải nén). App kiểm từng hóa đơn: chữ ký số, số tiền bằng chữ so với bằng số, tiền thuế theo từng thuế suất, cộng tiền hàng + thuế + phí, MST người mua, hóa đơn có mã thiếu mã CQT, ký sau ngày lập; tự gộp file trùng (bản gốc NCC + bản tải cổng) và phân Mua vào / Bán ra. Đối chiếu với các file danh sách tải từ hoadondientu.gdt.gov.vn (chọn nhiều file, mẫu cũ hay mới đều đọc được): hóa đơn trên cổng thiếu file XML, file không có trên cổng, lệch tiền, đã bị thay thế / điều chỉnh / hủy.",
   "date": "12/12/2026",
-  "sig": "kenWE8tDkx/lLU6IxGZxUp2T3i+LA3NewjfH68p59mAzBrKcMdcL/OTJ8Zn9Ng+3PtfQ3W2AQHM4OJaM1Lu8Ag=="
+  "sig": "ol4acfpZIjHsaiDJTim2gVEg2qtt1g4P7mBHZFh9FSuEMLiyFP1PuKs6ZOqIERCv31BvIdfdFPq/+43W7yrDBw=="
 }
