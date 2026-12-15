@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.0",
-  "size": 11496015,
-  "sha256": "e9804d1f7b1c1f4af435972e1b89804c5866a9e46a7354abaa4c7f13b2112c4e",
+  "version": "0.6.1",
+  "size": 11512472,
+  "sha256": "d0863475e8899077a51cb6ec68a6406a97e8a9c75f83673840e9de7eba32312a",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.0.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.0.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.1.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.1.zip"
   ],
-  "notes": "Sửa PDF và ảnh ngay trong app: bấm nút bút chì để sửa chữ có sẵn (giữ kiểu chữ, cỡ chữ), thêm chữ, che trắng, tô sáng, kẻ khung, chèn ảnh/chữ ký; ảnh thì cắt, xoay, lật, chỉnh sáng/tương phản. Hoàn tác Ctrl+Z, lưu ra bản mới. PDF đã ký số sẽ được cảnh báo vì sửa xong chữ ký không còn hợp lệ. In tờ khai XML: ô chữ ký số nằm ngay ô người ký như iTaxViewer.",
+  "notes": "Sửa chữ trên ảnh: bấm nút bút chì, chọn «Sửa chữ» rồi bấm vào chữ trên ảnh (hoặc kéo khung quanh nhiều chữ) để gõ lại — app tự nhận dạng chữ, chỉ thay đúng phần đổi, giữ cỡ chữ, màu chữ và màu nền.",
   "date": "15/12/2026",
-  "sig": "qnYEhd985dlZ0ceBwfQvZ1rY82s30T9JSGPl9jeDMqrytSFt1u/dufiOHxvHb5V103hz2hGJoJCvsCk3hPgQBw=="
+  "sig": "y0iVhuXIXU2PGAv6LlYKheux8Q5wI/hqWMSXwELBDiuZ654azNGOo6IKInkEaOM2NS/2fw1LGrfDFgfbgeCgCQ=="
 }
