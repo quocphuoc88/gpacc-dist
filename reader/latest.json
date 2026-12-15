@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.2",
-  "size": 13872958,
-  "sha256": "a64c3d120a8ad470945058a3f7ff97760e05efe20260b1b319f3e102280b6099",
+  "version": "0.6.3",
+  "size": 13948242,
+  "sha256": "3650e6b5e6b5a7ad09c1cac8c593cbd7cdb705ad4f477a0234b7ba489cfa59e4",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.2.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.2.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.3.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.3.zip"
   ],
-  "notes": "Sửa lỗi bấm Sửa chữ trên ảnh (hoặc OCR) hiện hộp «tesseract.exe - System Error … libcrypto-3-x64.dll was not found»: bổ sung thư viện còn thiếu cho bộ nhận dạng chữ; nếu bộ nhận dạng phụ lỗi thì tự dùng bộ của Windows, không bật hộp lỗi.",
+  "notes": "Tệp chữ (.txt, .log, .csv, .ini, .json, .md) mở thẳng vào khung soạn như Notepad: gõ sửa, Ctrl+S lưu (giữ nguyên bảng mã UTF-8 / Windows-1258 và kiểu xuống dòng), Ctrl+F tìm / thay, F3 tìm tiếp, A−/A+ cỡ chữ, xuống dòng tự động, In đúng nội dung đang sửa; đóng tab hay thoát khi chưa lưu thì hỏi lại. Chia đôi màn hình: kéo một tab thả vào nửa trái / phải (hoặc chuột phải tab → Xem cạnh nhau) để đọc hai tệp cạnh nhau, bấm khung nào thì thao tác trên khung đó; nút ◫ Bỏ chia đôi trên thanh tab. Kéo tab ra ngoài cửa sổ vẫn mở cửa sổ riêng.",
   "date": "15/12/2026",
-  "sig": "GBzDtUjekakD6WgVaay0YbJNHTYcTLXO8kOThsP3dcp5PIclRJB0adpG2HJv/7z2Tts7Qrc0IhvrGQWpKh/MDw=="
+  "sig": "9+tR4P6v8QQQUAlXjJs2ZtgbbJmPfR1tyuvic3zCQ356u+TpSi8Aj8VfGfYXWXxQeyfUpmliBRehFfzF+MD7AQ=="
 }
