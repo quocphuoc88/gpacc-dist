@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.1",
-  "size": 11512472,
-  "sha256": "d0863475e8899077a51cb6ec68a6406a97e8a9c75f83673840e9de7eba32312a",
+  "version": "0.6.2",
+  "size": 13872958,
+  "sha256": "a64c3d120a8ad470945058a3f7ff97760e05efe20260b1b319f3e102280b6099",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.1.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.1.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.2.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.2.zip"
   ],
-  "notes": "Sửa chữ trên ảnh: bấm nút bút chì, chọn «Sửa chữ» rồi bấm vào chữ trên ảnh (hoặc kéo khung quanh nhiều chữ) để gõ lại — app tự nhận dạng chữ, chỉ thay đúng phần đổi, giữ cỡ chữ, màu chữ và màu nền.",
+  "notes": "Sửa lỗi bấm Sửa chữ trên ảnh (hoặc OCR) hiện hộp «tesseract.exe - System Error … libcrypto-3-x64.dll was not found»: bổ sung thư viện còn thiếu cho bộ nhận dạng chữ; nếu bộ nhận dạng phụ lỗi thì tự dùng bộ của Windows, không bật hộp lỗi.",
   "date": "15/12/2026",
-  "sig": "y0iVhuXIXU2PGAv6LlYKheux8Q5wI/hqWMSXwELBDiuZ654azNGOo6IKInkEaOM2NS/2fw1LGrfDFgfbgeCgCQ=="
+  "sig": "GBzDtUjekakD6WgVaay0YbJNHTYcTLXO8kOThsP3dcp5PIclRJB0adpG2HJv/7z2Tts7Qrc0IhvrGQWpKh/MDw=="
 }
