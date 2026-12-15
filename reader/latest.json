@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.5.3",
-  "size": 11362995,
-  "sha256": "f36996e11f076088f79434262da6df93f4b5e58529b59cd03a7513914fe94727",
+  "version": "0.6.0",
+  "size": 11496015,
+  "sha256": "e9804d1f7b1c1f4af435972e1b89804c5866a9e46a7354abaa4c7f13b2112c4e",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.5.3.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.5.3.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.0.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.0.zip"
   ],
-  "notes": "Chuyển PDF sang Excel/Word giữ đúng bảng gốc: ô gộp, viền, độ rộng cột, chữ đậm/nghiêng, số/ngày/phần trăm đúng kiểu; Word ra đoạn văn liền mạch và bảng thật. Hộp chọn tệp nhớ thư mục vừa dùng; mở lại tệp Excel/Word/XML đã xem thì hiện ngay.",
-  "date": "12/12/2026",
-  "sig": "RS8oeuExgtWwb7RvEfzUkMUFEBR65dlsgmQFRqarSko5jbMgZnBzfGA+XnudnAmvlD4J6vZnK7rv3tJ0GhRkAw=="
+  "notes": "Sửa PDF và ảnh ngay trong app: bấm nút bút chì để sửa chữ có sẵn (giữ kiểu chữ, cỡ chữ), thêm chữ, che trắng, tô sáng, kẻ khung, chèn ảnh/chữ ký; ảnh thì cắt, xoay, lật, chỉnh sáng/tương phản. Hoàn tác Ctrl+Z, lưu ra bản mới. PDF đã ký số sẽ được cảnh báo vì sửa xong chữ ký không còn hợp lệ. In tờ khai XML: ô chữ ký số nằm ngay ô người ký như iTaxViewer.",
+  "date": "15/12/2026",
+  "sig": "qnYEhd985dlZ0ceBwfQvZ1rY82s30T9JSGPl9jeDMqrytSFt1u/dufiOHxvHb5V103hz2hGJoJCvsCk3hPgQBw=="
 }
