@@ -8,6 +8,11 @@
 #  dong, dong # la chu thich. Khong de nguyen am / chu d DINH LIEN chu so.
 # =============================================================================
 
+[26112708] 16/12/2026
+
+- Sửa (Tải hóa đơn): Cổng thuế nay giới hạn số lần chuyển trang danh sách hóa đơn — phần mềm nghỉ ngẫu nhiên vài giây giữa các trang, gặp báo «tra cứu nhiều lần» thì tự chờ rồi tải tiếp đúng trang đó. Trước đây tháng nhiều hóa đơn có thể chỉ tải được vài trang đầu.
+- Sửa: kết chuyển Nhật ký chung báo nhầm «Doanh thu đầu ra … lệch» và «Thuế GTGT đầu ra lệch» khi có hóa đơn bán ra điều chỉnh giảm (số âm) — số sổ sách vẫn đúng, chỉ là thông báo sai.
+
 [26112707] 10/12/2026
 
 - Cập nhật: thêm máy chủ tải Dropbox (thử trước GitHub) — máy có phần mềm diệt virus hoặc tường lửa chặn GitHub vẫn cập nhật được từ các lần sau.
