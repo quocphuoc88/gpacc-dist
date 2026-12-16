@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.3",
-  "size": 13948242,
-  "sha256": "3650e6b5e6b5a7ad09c1cac8c593cbd7cdb705ad4f477a0234b7ba489cfa59e4",
+  "version": "0.6.4",
+  "size": 13955658,
+  "sha256": "5955efccd52dff38cac7cf741bec87ff9263643a80410f436c523a09d88eac34",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.3.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.3.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.4.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.4.zip"
   ],
-  "notes": "Tệp chữ (.txt, .log, .csv, .ini, .json, .md) mở thẳng vào khung soạn như Notepad: gõ sửa, Ctrl+S lưu (giữ nguyên bảng mã UTF-8 / Windows-1258 và kiểu xuống dòng), Ctrl+F tìm / thay, F3 tìm tiếp, A−/A+ cỡ chữ, xuống dòng tự động, In đúng nội dung đang sửa; đóng tab hay thoát khi chưa lưu thì hỏi lại. Chia đôi màn hình: kéo một tab thả vào nửa trái / phải (hoặc chuột phải tab → Xem cạnh nhau) để đọc hai tệp cạnh nhau, bấm khung nào thì thao tác trên khung đó; nút ◫ Bỏ chia đôi trên thanh tab. Kéo tab ra ngoài cửa sổ vẫn mở cửa sổ riêng.",
-  "date": "15/12/2026",
-  "sig": "9+tR4P6v8QQQUAlXjJs2ZtgbbJmPfR1tyuvic3zCQ356u+TpSi8Aj8VfGfYXWXxQeyfUpmliBRehFfzF+MD7AQ=="
+  "notes": "Bôi chọn và chép chữ trên tờ khai / hóa đơn XML và PDF (như iTaxViewer): kéo chuột để bôi, bấm đúp chọn một từ hoặc một mã số, Ctrl+A chọn cả trang, Ctrl+C hoặc chuột phải → «Chép chữ đang bôi».",
+  "date": "16/12/2026",
+  "sig": "pcHx6VM6FmXAp4Zujwl2Oh+Vp7/2ASlV5gGGX5TJ2mZwRND2pJh/KRn7D2837/DclTVijXbw32rr4qoNWazXAQ=="
 }
