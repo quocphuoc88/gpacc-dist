@@ -1,3 +1,14 @@
+[26112413]
+- Mới (Giá thành Xây dựng): mỗi công trình khai được loại — Thi công (như cũ), Dịch vụ (kết chuyển hết chi phí vào giá vốn mỗi tháng) hoặc Xây dựng cơ bản tự làm (chuyển sang TSCĐ ở tháng nghiệm thu, không vào giá vốn).
+- Mới (Giá thành XD): công trình thi công kết chuyển giá vốn từng phần theo tháng và số tiền bạn khai; để trống thì chuyển hết như cũ.
+- Mới (Giá thành XD): nút «Nạp Bảng Ngoài» — nạp danh mục công trình, dở dang đầu kỳ, chi phí phát sinh và lương theo từng hợp đồng / trạm từ bảng Excel bạn đang theo dõi; xem trước Mới / Lệch / Trùng rồi mới bấm Đồng ý ghi.
+- Giá thành XD: «Kéo DL» tự lấy chi phí đã ghi thẳng vào tài khoản dở dang chi tiết (2412-…, 1543-…) đúng công trình, không đếm hai lần.
+- Mới (Giá thành XD): nút «DT theo ngày» — doanh thu cho thuê chia theo số ngày, doanh thu chưa thực hiện cuối kỳ.
+- Mới (Giá thành XD): nút «BCC» — theo dõi hợp tác kinh doanh: phần chia đối tác, góp vốn, doanh thu, khấu hao, so với sổ; cảnh báo hợp đồng thuê sắp hết hạn. Chi phí dịch vụ BCC kết chuyển sang tài khoản đối tác, không vào giá vốn.
+- Mới (Giá thành XD): nút «Xuất Gửi Khách» — tạo file Excel chỉ có số (không macro, ô số khoá) gửi khách xem giá thành, kèm danh sách điểm cần khách xác nhận.
+- Mới (Giá thành XD): nút «Nạp Phản Hồi» — đọc file khách gửi lại, xem trước câu trả lời, báo nếu khách sửa số; chỉ lưu khi bấm Đồng ý, không đổi số giá thành.
+- File Giá thành XD cũ không dùng tính năng mới thì kết quả y như trước.
+
 [26112412]
 - Sửa (Tải hóa đơn): Cổng thuế nay giới hạn số lần chuyển trang danh sách hóa đơn — phần mềm nghỉ ngẫu nhiên vài giây giữa các trang, gặp báo «tra cứu nhiều lần» thì tự chờ rồi tải tiếp đúng trang đó. Trước đây tháng nhiều hóa đơn có thể chỉ tải được vài trang đầu.
 - Sửa: kết chuyển Nhật ký chung báo nhầm «Doanh thu đầu ra … lệch» và «Thuế GTGT đầu ra lệch» khi có hóa đơn bán ra điều chỉnh giảm (số âm) — số sổ sách vẫn đúng, chỉ là thông báo sai.
