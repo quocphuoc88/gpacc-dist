@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.6",
-  "size": 14033496,
-  "sha256": "3b134177e141f4a0537e9dda7e9c616c7d38902d7519166704d351a94fd8be1c",
+  "version": "0.6.7",
+  "size": 14043749,
+  "sha256": "e7a4b7f95709aaa3e9e365ceb294a1f715f46495e5362f1f70dab745d35105c2",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.6.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.6.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.7.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.7.zip"
   ],
-  "notes": "Bấm vào ô chữ ký đã ký trên trang PDF ⇒ hiện thông tin chữ ký số: người ký, mã số thuế, thời điểm ký, CA cấp, hiệu lực chứng thư, tài liệu có bị sửa sau khi ký không; nút «Kiểm chữ ký» mở cùng cửa sổ, liệt kê mọi chữ ký. Hộp ký số mở nhanh: nhớ kết quả dò USB token, không cắm/rút USB thì hiện ngay, khỏi chờ driver chậm (VNPT-CA).",
+  "notes": "Khung chữ ký có ảnh chữ ký tay / con dấu: chọn ảnh PNG/JPG trong hộp ký, nền giấy (kể cả ảnh chụp điện thoại) tự trong suốt, xem trước ngay trên trang; app nhớ ảnh theo từng chứng thư.",
   "date": "18/12/2026",
-  "sig": "FVwyxihpiiqSSMgukOZwoIpPLHysufuTJSmVT1e0h/utGy90+G0cyBKddL4dkI6YP6XkEDByXhrQ+vaIhBSVAg=="
+  "sig": "iBxw7j5AyhLaiUXODopvXZ+Dylw86Hyo3WI/XKj7xCyp7jBNXZkwF7oNdyvc9xGF1FULFUwi0hfr5MlvzWWFDw=="
 }
