@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.4",
-  "size": 13955658,
-  "sha256": "5955efccd52dff38cac7cf741bec87ff9263643a80410f436c523a09d88eac34",
+  "version": "0.6.5",
+  "size": 13970125,
+  "sha256": "3b4d4dbc17f2b8fc3c8758fb72c8364b3b734f3ee90e2433f4de44882711705d",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.4.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.4.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.5.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.5.zip"
   ],
-  "notes": "Bôi chọn và chép chữ trên tờ khai / hóa đơn XML và PDF (như iTaxViewer): kéo chuột để bôi, bấm đúp chọn một từ hoặc một mã số, Ctrl+A chọn cả trang, Ctrl+C hoặc chuột phải → «Chép chữ đang bôi».",
-  "date": "16/12/2026",
-  "sig": "pcHx6VM6FmXAp4Zujwl2Oh+Vp7/2ASlV5gGGX5TJ2mZwRND2pJh/KRn7D2837/DclTVijXbw32rr4qoNWazXAQ=="
+  "notes": "Ký số PDF: hộp ký chỉ hiện chứng thư của USB token đang cắm và còn hạn (chứng thư hết hạn / token đã rút gấp vào một dòng), mở ngay không chờ dò token. Khung chữ ký: kéo chuột trên trang để vẽ khung ở chỗ tùy ý, kéo khung để dời, kéo ô vuông ở góc để phóng to / thu nhỏ; chữ trong khung to theo khung. Trang xoay ngang ký đúng chỗ, chữ đứng thẳng.",
+  "date": "18/12/2026",
+  "sig": "mrG0rLBYg5qsaYjeJH2Tb6QJHg1Qd4XHUuaOHgZpoSIV+GTXG/4IHJyN38+IwhA+KRgat9rfGDQmDcDoo5MlAw=="
 }
