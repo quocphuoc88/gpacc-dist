@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.5",
-  "size": 13970125,
-  "sha256": "3b4d4dbc17f2b8fc3c8758fb72c8364b3b734f3ee90e2433f4de44882711705d",
+  "version": "0.6.6",
+  "size": 14033496,
+  "sha256": "3b134177e141f4a0537e9dda7e9c616c7d38902d7519166704d351a94fd8be1c",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.5.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.5.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.6.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.6.zip"
   ],
-  "notes": "Ký số PDF: hộp ký chỉ hiện chứng thư của USB token đang cắm và còn hạn (chứng thư hết hạn / token đã rút gấp vào một dòng), mở ngay không chờ dò token. Khung chữ ký: kéo chuột trên trang để vẽ khung ở chỗ tùy ý, kéo khung để dời, kéo ô vuông ở góc để phóng to / thu nhỏ; chữ trong khung to theo khung. Trang xoay ngang ký đúng chỗ, chữ đứng thẳng.",
+  "notes": "Bấm vào ô chữ ký đã ký trên trang PDF ⇒ hiện thông tin chữ ký số: người ký, mã số thuế, thời điểm ký, CA cấp, hiệu lực chứng thư, tài liệu có bị sửa sau khi ký không; nút «Kiểm chữ ký» mở cùng cửa sổ, liệt kê mọi chữ ký. Hộp ký số mở nhanh: nhớ kết quả dò USB token, không cắm/rút USB thì hiện ngay, khỏi chờ driver chậm (VNPT-CA).",
   "date": "18/12/2026",
-  "sig": "mrG0rLBYg5qsaYjeJH2Tb6QJHg1Qd4XHUuaOHgZpoSIV+GTXG/4IHJyN38+IwhA+KRgat9rfGDQmDcDoo5MlAw=="
+  "sig": "FVwyxihpiiqSSMgukOZwoIpPLHysufuTJSmVT1e0h/utGy90+G0cyBKddL4dkI6YP6XkEDByXhrQ+vaIhBSVAg=="
 }
