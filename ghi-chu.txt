@@ -16,6 +16,10 @@
 #  Cu de mot dau cach truoc chu so la an toan. giao_khach.py tu kiem dieu nay.
 # =============================================================================
 
+[26112709] 19/12/2026
+
+- Sửa (Tải hóa đơn): máy có cài add-in GPAcc mà mở sổ bản file thì bấm «Thực hiện» báo lỗi «Object reference not set…» rồi nút tải bị khoá — nay sổ tự tải hóa đơn và tải XML bình thường.
+
 [26112708] 16/12/2026
 
 - Sửa (Tải hóa đơn): Cổng thuế nay giới hạn số lần chuyển trang danh sách hóa đơn — phần mềm nghỉ ngẫu nhiên vài giây giữa các trang, gặp báo «tra cứu nhiều lần» thì tự chờ rồi tải tiếp đúng trang đó. Trước đây tháng nhiều hóa đơn có thể chỉ tải được vài trang đầu.
