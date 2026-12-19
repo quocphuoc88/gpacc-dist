@@ -1,3 +1,7 @@
+[26112414]
+- Sửa (Tải hóa đơn): bấm «Tải XML» không còn làm Excel đứng (Not Responding) khi Cổng thuế chậm — tải XML nay chạy nền như nút «Thực hiện».
+- Sửa: bấm «Sổ gần đây» (tab GPAcc) bị treo khoảng 20 giây khi danh sách có sổ nằm trên ổ mạng / máy khác đang mất kết nối — nay danh sách chỉ giữ sổ trên máy này.
+
 [26112413]
 - Mới (Giá thành Xây dựng): mỗi công trình khai được loại — Thi công (như cũ), Dịch vụ (kết chuyển hết chi phí vào giá vốn mỗi tháng) hoặc Xây dựng cơ bản tự làm (chuyển sang TSCĐ ở tháng nghiệm thu, không vào giá vốn).
 - Mới (Giá thành XD): công trình thi công kết chuyển giá vốn từng phần theo tháng và số tiền bạn khai; để trống thì chuyển hết như cũ.
