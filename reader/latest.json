@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.7",
-  "size": 14043749,
-  "sha256": "e7a4b7f95709aaa3e9e365ceb294a1f715f46495e5362f1f70dab745d35105c2",
+  "version": "0.6.8",
+  "size": 14105608,
+  "sha256": "8a41eef5760409d245a4723b05d00c662f41529f5f0f655c71fd18a325c65375",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.7.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.7.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.8.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.8.zip"
   ],
-  "notes": "Khung chữ ký có ảnh chữ ký tay / con dấu: chọn ảnh PNG/JPG trong hộp ký, nền giấy (kể cả ảnh chụp điện thoại) tự trong suốt, xem trước ngay trên trang; app nhớ ảnh theo từng chứng thư.",
-  "date": "18/12/2026",
-  "sig": "iBxw7j5AyhLaiUXODopvXZ+Dylw86Hyo3WI/XKj7xCyp7jBNXZkwF7oNdyvc9xGF1FULFUwi0hfr5MlvzWWFDw=="
+  "notes": "Ghép CCCD 2 mặt lên một tờ A4 (tự cắt nền thừa, kéo thẳng thẻ, xoay từng ảnh) → PDF + ảnh ghép. Ctrl+R / Ctrl+L xoay ảnh / trang PDF và lưu luôn như Photo Viewer.",
+  "date": "21/12/2026",
+  "sig": "xlK+h7l5/3TFqZogEwWfRFQIwSNg1Z8mETR6m2uSzQIHApTrEgF05lKVtvp+Hfu8oDSurhcwPbJIAIQyQZuuAQ=="
 }
