@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.8",
-  "size": 14105608,
-  "sha256": "8a41eef5760409d245a4723b05d00c662f41529f5f0f655c71fd18a325c65375",
+  "version": "0.6.9",
+  "size": 14106395,
+  "sha256": "4fcbc0d0b68f43457a0333f5d3c3b30e7d4c763ace8b3fe1b14e8482bdf2d42e",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.8.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.8.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.9.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.9.zip"
   ],
-  "notes": "Ghép CCCD 2 mặt lên một tờ A4 (tự cắt nền thừa, kéo thẳng thẻ, xoay từng ảnh) → PDF + ảnh ghép. Ctrl+R / Ctrl+L xoay ảnh / trang PDF và lưu luôn như Photo Viewer.",
+  "notes": "Tờ khai XML: dòng tổng in đậm (vd phụ lục 03-1A/TNDN [04], [12], [18], [22]) nay có dấu chấm ngăn hàng nghìn như các dòng khác.",
   "date": "21/12/2026",
-  "sig": "xlK+h7l5/3TFqZogEwWfRFQIwSNg1Z8mETR6m2uSzQIHApTrEgF05lKVtvp+Hfu8oDSurhcwPbJIAIQyQZuuAQ=="
+  "sig": "EiyrXg3Uxlx9gBqGehYIcrTkRkpQKQ4Ao2688yJNjMG2RaFaoQLIa2PrG7WZvjhuLyLP8/mmJNUSY0ic3CJGAQ=="
 }
