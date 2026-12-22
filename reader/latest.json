@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.7.2",
-  "size": 14317699,
-  "sha256": "887867fbd273fda8a507160f1bae9264bcbcd9f47b81cf2c0e33b629623350f5",
+  "version": "0.7.3",
+  "size": 14340268,
+  "sha256": "4dda7f06e2431b74ba883a6ee3540af27cb7d2d5c1d7ae894df7bf4ea85e7764",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.2.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.2.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.3.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.3.zip"
   ],
-  "notes": "Đọc hóa đơn điện tử đời cũ (trước TT78) của nhiều nhà mạng, cả file đuôi .inv, xem thành tờ hóa đơn và xuất bảng kê Excel; sửa lỗi báo chữ ký «không hợp lệ» oan với hóa đơn đời cũ; bảng hàng nhiều cột không tràn khung; hóa đơn nháp hiện đủ ngày và tên hàng.",
+  "notes": "Đọc biên lai thu phí, lệ phí điện tử (kiểu cũ 01BLP và kiểu mới EBL01): hiện đúng tờ biên lai, có số tờ khai hải quan với phí hạ tầng cảng; xuất Excel ra trang riêng «Biên lai thu phí», không còn lẫn vào hóa đơn thuế suất 0%; hiện thêm mã tra cứu của hóa đơn, biên lai đời cũ.",
   "date": "22/12/2026",
-  "sig": "BKmK36SVtFl4e4isIG8H0AsaP4+uC5VdjF788O6Kgec7VhCBdtwo9dNDUZJ75VLwNeNwW65ZLWsmt98mfrVjAg=="
+  "sig": "U97qRUFsryNQmoTVI4hQzZM++9SYpaD8XUAtULc3hdt5HbNcIYUIbaVPftmzIOZLnqBs6FqeyLyKTTH/Me7rDw=="
 }
