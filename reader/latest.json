@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.6.9",
-  "size": 14106395,
-  "sha256": "4fcbc0d0b68f43457a0333f5d3c3b30e7d4c763ace8b3fe1b14e8482bdf2d42e",
+  "version": "0.7.0",
+  "size": 14144658,
+  "sha256": "f0ec5e94b0303a580445f11b8d4b8540f9ed02b863a7824c721ee47ca20b535f",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.6.9.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.6.9.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.0.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.0.zip"
   ],
-  "notes": "Tờ khai XML: dòng tổng in đậm (vd phụ lục 03-1A/TNDN [04], [12], [18], [22]) nay có dấu chấm ngăn hàng nghìn như các dòng khác.",
-  "date": "21/12/2026",
-  "sig": "EiyrXg3Uxlx9gBqGehYIcrTkRkpQKQ4Ao2688yJNjMG2RaFaoQLIa2PrG7WZvjhuLyLP8/mmJNUSY0ic3CJGAQ=="
+  "notes": "PDF có mật khẩu: hiện hộp gõ mật khẩu để mở (nhớ trong lúc mở app). Nút 🎨 giao diện như Office Theme của Excel: Nhiều màu / Trắng / Xám đậm / Đen / Theo Windows, chọn màu nhấn, cỡ chữ 90–125%.",
+  "date": "22/12/2026",
+  "sig": "/3ihOy9wo+gCWsMz38dVAzf9MCtS1DjBMhvc3e4xbZUEgS2D8+WW43TyBj1jkT1PbFxQ75PKeEcTmz1E0aY7Ag=="
 }
