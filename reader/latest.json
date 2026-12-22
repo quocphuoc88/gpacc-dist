@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.7.0",
-  "size": 14144658,
-  "sha256": "f0ec5e94b0303a580445f11b8d4b8540f9ed02b863a7824c721ee47ca20b535f",
+  "version": "0.7.1",
+  "size": 14177382,
+  "sha256": "0b46eaa9e5b9106c067f25f94b6e7384df209c56653562c4e80e7f5a26dd98ff",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.0.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.0.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.1.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.1.zip"
   ],
-  "notes": "PDF có mật khẩu: hiện hộp gõ mật khẩu để mở (nhớ trong lúc mở app). Nút 🎨 giao diện như Office Theme của Excel: Nhiều màu / Trắng / Xám đậm / Đen / Theo Windows, chọn màu nhấn, cỡ chữ 90–125%.",
+  "notes": "Giữ Ctrl + lăn chuột để phóng to / thu nhỏ; nút xoay ↺ ↻ trên thanh công cụ; đọc và xuất Excel giấy nộp tiền, thông báo nộp thuế, chứng từ khấu trừ TNCN (XML); sửa lỗi báo chữ ký «không hợp lệ» oan với file của cổng nộp thuế.",
   "date": "22/12/2026",
-  "sig": "/3ihOy9wo+gCWsMz38dVAzf9MCtS1DjBMhvc3e4xbZUEgS2D8+WW43TyBj1jkT1PbFxQ75PKeEcTmz1E0aY7Ag=="
+  "sig": "txCi6jjs4zIjceeiSwC5WJJYfx6DXGQK75IDINmANNDMmM0f9/+MDGhVNCjUftWbxHwY9Ey6WwczmAclYUBJAA=="
 }
