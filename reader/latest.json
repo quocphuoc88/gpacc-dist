@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.7.1",
-  "size": 14177382,
-  "sha256": "0b46eaa9e5b9106c067f25f94b6e7384df209c56653562c4e80e7f5a26dd98ff",
+  "version": "0.7.2",
+  "size": 14317699,
+  "sha256": "887867fbd273fda8a507160f1bae9264bcbcd9f47b81cf2c0e33b629623350f5",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.1.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.1.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.2.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.2.zip"
   ],
-  "notes": "Giữ Ctrl + lăn chuột để phóng to / thu nhỏ; nút xoay ↺ ↻ trên thanh công cụ; đọc và xuất Excel giấy nộp tiền, thông báo nộp thuế, chứng từ khấu trừ TNCN (XML); sửa lỗi báo chữ ký «không hợp lệ» oan với file của cổng nộp thuế.",
+  "notes": "Đọc hóa đơn điện tử đời cũ (trước TT78) của nhiều nhà mạng, cả file đuôi .inv, xem thành tờ hóa đơn và xuất bảng kê Excel; sửa lỗi báo chữ ký «không hợp lệ» oan với hóa đơn đời cũ; bảng hàng nhiều cột không tràn khung; hóa đơn nháp hiện đủ ngày và tên hàng.",
   "date": "22/12/2026",
-  "sig": "txCi6jjs4zIjceeiSwC5WJJYfx6DXGQK75IDINmANNDMmM0f9/+MDGhVNCjUftWbxHwY9Ey6WwczmAclYUBJAA=="
+  "sig": "BKmK36SVtFl4e4isIG8H0AsaP4+uC5VdjF788O6Kgec7VhCBdtwo9dNDUZJ75VLwNeNwW65ZLWsmt98mfrVjAg=="
 }
