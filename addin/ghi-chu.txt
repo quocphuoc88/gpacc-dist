@@ -1,3 +1,8 @@
+[26112415]
+- Sửa: đóng Excel 64-bit không còn bị treo khoảng 10 giây rồi báo lỗi.
+- Sửa: vừa cập nhật xong mà mở rồi đóng Excel nhanh vài lần liền thì add-in không còn tự quay về bản cũ.
+- Sửa: đóng Excel ngay sau khi xem công nợ nhiều năm không còn để sót một Excel chạy ngầm.
+
 [26112414]
 - Sửa (Tải hóa đơn): bấm «Tải XML» không còn làm Excel đứng (Not Responding) khi Cổng thuế chậm — tải XML nay chạy nền như nút «Thực hiện».
 - Sửa: bấm «Sổ gần đây» (tab GPAcc) bị treo khoảng 20 giây khi danh sách có sổ nằm trên ổ mạng / máy khác đang mất kết nối — nay danh sách chỉ giữ sổ trên máy này.
