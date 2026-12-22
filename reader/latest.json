@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.7.3",
-  "size": 14340268,
-  "sha256": "4dda7f06e2431b74ba883a6ee3540af27cb7d2d5c1d7ae894df7bf4ea85e7764",
+  "version": "0.7.4",
+  "size": 14369617,
+  "sha256": "8f993e0a44b2701e417d7606363777618c29ee90a4778c7a511939719a3ad4b2",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.3.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.3.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.4.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.4.zip"
   ],
-  "notes": "Đọc biên lai thu phí, lệ phí điện tử (kiểu cũ 01BLP và kiểu mới EBL01): hiện đúng tờ biên lai, có số tờ khai hải quan với phí hạ tầng cảng; xuất Excel ra trang riêng «Biên lai thu phí», không còn lẫn vào hóa đơn thuế suất 0%; hiện thêm mã tra cứu của hóa đơn, biên lai đời cũ.",
+  "notes": "Nút ‹ › ở hai mép khung xem và phím ← → để chuyển sang file trước / sau trong cùng thư mục, như trình xem ảnh của Windows: dùng cho PDF, ảnh, hóa đơn và tờ khai XML, Excel, Word, file chữ; mở ngay trong tab đang xem, góc dưới ghi «File 3/25 trong thư mục».",
   "date": "22/12/2026",
-  "sig": "U97qRUFsryNQmoTVI4hQzZM++9SYpaD8XUAtULc3hdt5HbNcIYUIbaVPftmzIOZLnqBs6FqeyLyKTTH/Me7rDw=="
+  "sig": "7UupCBu93rEdGHhVLWqcNQYdu0pFeQa8TbxulweNaSwW55cmA0HngaoxYHh/b6IXJnq98zKuu1bXQPhgwpw+Bg=="
 }
