@@ -1,3 +1,7 @@
+[26112416]
+- Sửa: sổ TT200 / TT133 khi lệnh dừng vì lỗi nay báo rõ nguyên nhân thay cho mã lỗi khó hiểu.
+- Mới: khi chuyển sổ sang add-in, GPAcc báo trước những nút dùng macro riêng của sổ sẽ không chạy được nữa.
+
 [26112415]
 - Sửa: đóng Excel 64-bit không còn bị treo khoảng 10 giây rồi báo lỗi.
 - Sửa: vừa cập nhật xong mà mở rồi đóng Excel nhanh vài lần liền thì add-in không còn tự quay về bản cũ.
