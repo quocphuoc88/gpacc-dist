@@ -1,3 +1,8 @@
+[26122402]
+- Sửa (sổ TT99, TT200, TT133, TT152): tháng có doanh thu âm (hóa đơn điều chỉnh giảm lớn hơn doanh thu trong tháng) nay kết chuyển đúng một chiều Nợ 511 / Có 911 và ghi số âm. Trước đây máy ghi ngược Nợ 911 / Có 511, làm phát sinh TK 511 và 911 bị phình lên. Lãi lỗ không đổi.
+- Sửa (sổ TT99, TT200, TT133, TT152): giảm giá, chiết khấu, hàng bán bị trả lại ghi thẳng vào TK 521 nay cuối tháng tự kết chuyển hết sang TK 511, rồi mới kết chuyển sang 911. Sổ TT99 Nhiều Chi Nhánh kết chuyển riêng theo từng chi nhánh.
+- LƯU Ý khi bấm Kết chuyển Nhật ký chung lại: sổ TT200, TT133, TT152 từng ghi thẳng TK 521 thì lãi ở TK 4212 sẽ giảm đúng bằng số 521 còn treo; sổ TT99 thì lãi trên báo cáo Kết quả kinh doanh sẽ khớp lại với TK 4212. Năm đã nộp báo cáo, anh chị sao lưu và đối chiếu trước khi kết chuyển lại.
+
 [26122401]
 - Sửa (sổ TT200, TT133): kết chuyển từ sheet Tổng hợp định khoản nay ra đúng lãi lỗ ở TK 4212 khi trong tháng có chi phí hoặc doanh thu bị âm. Nút Kết chuyển Nhật ký chung vốn đã đúng.
 - Sửa (sổ TT200): Tổng hợp định khoản nay tự điền số chứng từ, nội dung và tài khoản Có cho dòng phân bổ chi phí trả trước, không phải gõ tay nữa.
