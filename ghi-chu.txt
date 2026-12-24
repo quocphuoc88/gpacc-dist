@@ -16,6 +16,16 @@
 #  Cu de mot dau cach truoc chu so la an toan. giao_khach.py tu kiem dieu nay.
 # =============================================================================
 
+[26112710] 24/12/2026
+
+- Sửa: tiền cuối kỳ trên Lưu chuyển tiền tệ, cả trực tiếp và gián tiếp, nay tính đủ để khớp Bảng cân đối kế toán. Khoản nào chưa có dòng phù hợp, GPAcc báo rõ tài khoản và số tiền.
+- Sửa: tiền nộp thuế GTGT hàng nhập khẩu (TK 33312) nay nằm ở chỉ tiêu 07 của Lưu chuyển tiền tệ trực tiếp.
+- Mới: tiền gửi kỳ hạn tới 3 tháng (TK 12811) được tính là tương đương tiền trên Lưu chuyển tiền tệ và Bảng cân đối kế toán.
+- Sổ đang dùng: bấm Yes khi GPAcc hỏi «Nâng cấp bố cục», rồi bấm Cập Nhật lần lượt Kết quả kinh doanh, Cân đối kế toán và hai tờ Lưu chuyển tiền tệ. Dòng và số bạn tự thêm vẫn giữ nguyên.
+- Sửa: hóa đơn điều chỉnh giảm (số âm) trên bảng Phân bổ - Khấu hao nay được trừ dần từng tháng, trước đây chỉ trừ ở tháng đầu. Sổ có hóa đơn loại này: kết chuyển lại phân bổ và Nhật ký chung.
+- Sửa: sổ có mở tài khoản con của 711, 811 (như 8111, 8112) nay kết chuyển cuối kỳ chạy trọn, không còn dừng giữa chừng.
+- Sửa: hạch toán thanh lý tài sản tự ghi vào tài khoản con của 811 dành cho chi phí hợp lệ; nếu sổ đặt tên khác, GPAcc hiện danh sách để bạn chọn.
+
 [26112709] 19/12/2026
 
 - Sửa (Tải hóa đơn): máy có cài add-in GPAcc mà mở sổ bản file thì bấm «Thực hiện» báo lỗi «Object reference not set…» rồi nút tải bị khoá — nay sổ tự tải hóa đơn và tải XML bình thường.

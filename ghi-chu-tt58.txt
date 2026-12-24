@@ -8,6 +8,12 @@
 #  dong, dong # la chu thich. Khong de nguyen am / chu d DINH LIEN chu so.
 # =============================================================================
 
+[26112710] 24/12/2026
+
+- Sửa: hóa đơn điều chỉnh giảm (số âm) trên bảng Phân bổ - Khấu hao nay được trừ dần từng tháng, trước đây chỉ trừ ở tháng đầu. Sổ có hóa đơn loại này: kết chuyển lại phân bổ và Nhật ký chung.
+- Sửa: sổ có mở tài khoản con của 711, 811 (như 8111, 8112) nay kết chuyển cuối kỳ chạy trọn, không còn dừng giữa chừng.
+- Sửa: hạch toán thanh lý tài sản tự ghi vào tài khoản con của 811 dành cho chi phí hợp lệ; nếu sổ đặt tên khác, GPAcc hiện danh sách để bạn chọn.
+
 [26112709] 19/12/2026
 
 - Sửa (Tải hóa đơn): máy có cài add-in GPAcc mà mở sổ bản file thì bấm «Thực hiện» báo lỗi «Object reference not set…» rồi nút tải bị khoá — nay sổ tự tải hóa đơn và tải XML bình thường.
