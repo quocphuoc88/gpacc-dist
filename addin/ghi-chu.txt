@@ -1,3 +1,9 @@
+[26122401]
+- Sửa (sổ TT200, TT133): kết chuyển từ sheet Tổng hợp định khoản nay ra đúng lãi lỗ ở TK 4212 khi trong tháng có chi phí hoặc doanh thu bị âm. Nút Kết chuyển Nhật ký chung vốn đã đúng.
+- Sửa (sổ TT200): Tổng hợp định khoản nay tự điền số chứng từ, nội dung và tài khoản Có cho dòng phân bổ chi phí trả trước, không phải gõ tay nữa.
+- Sửa (sổ TT200): tài sản dùng tài khoản con (như 2111-01) nay được ghi khấu hao vào đúng tài khoản con 2141-01; trước đây kết chuyển từ Tổng hợp định khoản bị dừng.
+- Sổ TT200, TT133 từng kết chuyển từ Tổng hợp định khoản trong tháng có số âm: bấm Tổng hợp và Kết chuyển lại một lần để số được tính lại.
+
 [26112423]
 - Sửa (sổ TT99): tiền cuối kỳ trên Lưu chuyển tiền tệ, cả trực tiếp và gián tiếp, nay tính đủ để khớp Bảng cân đối kế toán. Khoản nào chưa có dòng phù hợp, GPAcc báo rõ tài khoản và số tiền.
 - Sửa (sổ TT99): tiền nộp thuế GTGT hàng nhập khẩu (TK 33312) nay nằm ở chỉ tiêu 07 của Lưu chuyển tiền tệ trực tiếp.
