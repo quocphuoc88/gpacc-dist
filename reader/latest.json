@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.7.4",
-  "size": 14369617,
-  "sha256": "8f993e0a44b2701e417d7606363777618c29ee90a4778c7a511939719a3ad4b2",
+  "version": "0.7.5",
+  "size": 14379476,
+  "sha256": "c900269d12ab24ebfdf4be40efbe0b3561a8bc0a0049af17b6847e2992f47956",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.4.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.4.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.5.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.5.zip"
   ],
-  "notes": "Nút ‹ › ở hai mép khung xem và phím ← → để chuyển sang file trước / sau trong cùng thư mục, như trình xem ảnh của Windows: dùng cho PDF, ảnh, hóa đơn và tờ khai XML, Excel, Word, file chữ; mở ngay trong tab đang xem, góc dưới ghi «File 3/25 trong thư mục».",
-  "date": "22/12/2026",
-  "sig": "7UupCBu93rEdGHhVLWqcNQYdu0pFeQa8TbxulweNaSwW55cmA0HngaoxYHh/b6IXJnq98zKuu1bXQPhgwpw+Bg=="
+  "notes": "Sửa lỗi bấm mở không lên trên máy dùng card Intel có driver cũ (UHD 620 và tương tự): Reader không còn dùng phần Vulkan của driver. Không dựng được cửa sổ thì hiện bảng báo lỗi thay vì tắt im lặng.",
+  "date": "28/12/2026",
+  "sig": "3AFz1EJcOjICNnOQehajW9cgP7IVOLML7+/A22aIWSJMVjuh2PXkLTQgIIly0DSBb0RvOeqnlKchh/pIe/l6AA=="
 }
