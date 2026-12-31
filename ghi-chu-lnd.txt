@@ -7,6 +7,13 @@
 #  dong, dong # la chu thich. Khong de nguyen am / chu d DINH LIEN chu so.
 # =============================================================================
 
+[26123101] 31/12/2026
+
+- Sửa: sổ để trên máy chủ hoặc ổ mạng dùng chung nay bấm Cập nhật chạy trọn, không còn đứng ở bước nén hay báo lỗi. Riêng lần cập nhật lên bản này, nếu sổ đang nằm trên máy chủ mà vẫn lỗi: chép sổ ra ổ C hoặc D của máy, cập nhật xong rồi chép lại; từ lần sau cập nhật thẳng trên máy chủ được.
+- Sửa: tháng có doanh thu âm (hóa đơn điều chỉnh giảm lớn hơn doanh thu trong tháng) nay kết chuyển đúng một chiều Nợ 511 / Có 911 và ghi số âm. Trước đây máy ghi ngược Nợ 911 / Có 511, làm phát sinh TK 511 và 911 bị phình lên. Lãi lỗ không đổi.
+- Sửa: giảm giá, chiết khấu, hàng bán bị trả lại ghi thẳng vào TK 521 nay cuối tháng tự kết chuyển hết sang TK 511, rồi mới kết chuyển sang 911.
+- Bấm Kết chuyển Nhật ký chung lại để số được tính lại; lãi trên Kết quả kinh doanh sẽ khớp với TK 4212. Năm đã nộp báo cáo, bạn sao lưu và đối chiếu trước khi kết chuyển lại.
+
 [26112710] 24/12/2026
 
 - Sửa: tiền cuối kỳ trên Lưu chuyển tiền tệ, cả trực tiếp và gián tiếp, nay tính đủ để khớp Bảng cân đối kế toán. Khoản nào chưa có dòng phù hợp, GPAcc báo rõ tài khoản và số tiền.
