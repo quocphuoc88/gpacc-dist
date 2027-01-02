@@ -1,13 +1,13 @@
 {
   "app": "GPAccReader",
-  "version": "0.7.5",
-  "size": 14379476,
-  "sha256": "c900269d12ab24ebfdf4be40efbe0b3561a8bc0a0049af17b6847e2992f47956",
+  "version": "0.7.6",
+  "size": 14380058,
+  "sha256": "5ff3c950d900f86af05c345ce3c7133064707e7111c5fea3563c0d299b319cdc",
   "urls": [
-    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.5.zip",
-    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.5.zip"
+    "https://quocphuoc88.github.io/gpacc-dist/reader/GPAccReader-0.7.6.zip",
+    "https://raw.githubusercontent.com/quocphuoc88/gpacc-dist/main/reader/GPAccReader-0.7.6.zip"
   ],
-  "notes": "Sửa lỗi bấm mở không lên trên máy dùng card Intel có driver cũ (UHD 620 và tương tự): Reader không còn dùng phần Vulkan của driver. Không dựng được cửa sổ thì hiện bảng báo lỗi thay vì tắt im lặng.",
-  "date": "28/12/2026",
-  "sig": "3AFz1EJcOjICNnOQehajW9cgP7IVOLML7+/A22aIWSJMVjuh2PXkLTQgIIly0DSBb0RvOeqnlKchh/pIe/l6AA=="
+  "notes": "Ctrl+P in được ngay, kể cả khi nhả phím nhanh. Thêm bảng phím tắt: bấm nút bàn phím góc phải hoặc F1. Mới có Ctrl+S lưu bản sao PDF, Page Up/Page Down sang trang, Home/End về đầu hoặc cuối file.",
+  "date": "02/01/2027",
+  "sig": "H8QEKKbT+SdITXmqpP6mFTHUU/9aX+3iy8pN3q6VD7zDjU7CtJKBfana1gcbqSBfSoddrDgqBWIOaYJcsSKjDg=="
 }
